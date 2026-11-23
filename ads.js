@@ -8,7 +8,7 @@
  */
 
 // 1. URL TARGET DIRECT LINK SPONSOR
-const DIRECT_LINK_TEMPLATE = "https://tutaniaunfastrothermuck.com/ZTrJC7462e718e35a7b6316b1a2d2e5008b1249324aca?q={QUERY}";
+const DIRECT_LINK_TEMPLATE = "https://tutaniaunfastrothermuck.com/W6rWWd955e4770edb238e90820e5b2aa4aae42e30ff30?q={QUERY}";
 
 // 2. KONFIGURASI PERILAKU
 const CONFIG = {
